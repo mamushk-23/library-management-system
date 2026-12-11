@@ -5,11 +5,14 @@ import { AuthModule } from './auth/auth.module';
 import { BooksModule } from './books/books.module';
 import { GenresModule } from './genres/genres.module';
 import { UsersModule } from './users/users.module';
+import { BorrowRequestsModule } from './borrow-requests/borrow-requests.module';
+import { BookingsModule } from './bookings/bookings.module';
 
 @Module({
   imports: [
     ThrottlerModule.forRoot({ ttl: 60, limit: 5 }),
     PrismaModule, AuthModule, BooksModule, GenresModule, UsersModule,
+    BorrowRequestsModule, BookingsModule,
   ],
 })
 export class AppModule {}
